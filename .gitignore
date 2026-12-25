@@ -1,0 +1,4 @@
+__pycache__/
+results/live.json
+hard/out/
+hard/cache/
